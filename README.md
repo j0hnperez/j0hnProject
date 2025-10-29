@@ -1,2 +1,2 @@
 # j0hnProject
-Prueba de repositorio nuevo
+Proyecto de práctica con Git y GitHub
